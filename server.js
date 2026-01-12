@@ -38,8 +38,8 @@ app.get('/', (req, res) => {
       </head>
       <body>
         <div class="container">
-          <h1>🚀 Deployment Successful!</h1>
-          <p>This app was deployed using <strong>GitHub Actions</strong></p>
+          <h1>🎯 Updated via GitHub Actions!</h1>
+          <p>This deployment was triggered automatically</strong></p>
           <p>Running on <strong>Azure App Service</strong></p>
           <div class="badge">✅ CI/CD Pipeline Active</div>
           <p style="margin-top: 30px; font-size: 0.9em;">
